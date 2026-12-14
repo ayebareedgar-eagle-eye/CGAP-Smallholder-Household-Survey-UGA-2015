@@ -15,6 +15,7 @@
 | **Year / Semester** | Year 1, Semester 2 |
 | **Dataset** | CGAP Smallholder Household Survey 2015, Uganda |
 | **Repository** | CGAP-Smallholder-Household-Survey-UGA-2015 |
+| **GitHub** | https://github.com/eagleeye-edgar/CGAP-Smallholder-Household-Survey-UGA-2015 |
 | **Language** | Python 3.11 |
 
 ---
@@ -67,9 +68,7 @@ It does **not** claim that mobile money *causes* higher income. The data are cro
 Commissioned by the Consultative Group to Assist the Poor (CGAP) and the World Bank.
 
 **This GitHub Repository:**
-https://github.com/YOUR-USERNAME/CGAP-Smallholder-Household-Survey-UGA-2015
-
-> Replace `YOUR-USERNAME` with your GitHub username.
+https://github.com/eagleeye-edgar/CGAP-Smallholder-Household-Survey-UGA-2015
 
 **Other sources:**
 - World Bank Microdata Library: Catalog 2574 / 2585
@@ -114,3 +113,4 @@ https://github.com/YOUR-USERNAME/CGAP-Smallholder-Household-Survey-UGA-2015
 ---
 
 ## 5. Repository Structure
+
