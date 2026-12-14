@@ -11,7 +11,7 @@
 | **Programme** | Master of Artificial Intelligence & Data Science |
 | **School** | School of Computing and Engineering |
 | **Course** | S26.CAI 7202 – Capstone Project I |
-| **Supervisor** | [Insert Supervisor Name] |
+| **Supervisor** | [DR.Kassim Kalinaki] |
 | **Year / Semester** | Year 1, Semester 2 |
 | **Dataset** | CGAP Smallholder Household Survey 2015, Uganda |
 | **Repository** | CGAP-Smallholder-Household-Survey-UGA-2015 |
