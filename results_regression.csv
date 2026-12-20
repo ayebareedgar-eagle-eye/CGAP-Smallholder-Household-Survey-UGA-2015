@@ -1,0 +1,3 @@
+Model,Best_Params,MAE,RMSE,R2
+XGBoost Regressor,"{'reg__learning_rate': 0.03, 'reg__max_depth': 3, 'reg__subsample': 0.8}",10.291354179382324,12.777251795755943,0.3684529662132263
+Random Forest Regressor,{'reg__max_depth': 10},10.42269188082447,12.87501518470019,0.35875165698731626

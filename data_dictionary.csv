@@ -1,0 +1,18 @@
+Column,Source,Construction
+HHID,Both files,Household identifier — linking & leakage prevention only
+region,Single I8,Region (Central/Eastern/Northern/Western)
+age,Single D5,"Respondent age, 99 recoded to missing"
+gender_female,Single D3,"1 if D3=2 (Female), 0 if D3=1 (Male)"
+education,Single D8,"Education code 0-11, ordinal, higher = more education"
+urban,Single Urb_rur,"1 if Urb_rur=1 (Urban), 0 if 2 (Rural)"
+farm_size,Multiple A2,"Max A2 per HHID, hectares, winsorised 1%/99%"
+household_size,Multiple,Count of members per HHID
+income_diversification,Multiple H1_1..H1_9,Distinct income sources reported by any member
+financial_inclusion,Derived %3.2.5,1 if F3_3 bank OR F3_2 mobile money OR F3_5 SACCO/MFI
+mobile_money_own,"Derived, Single F3_2",1 if F3_2=1 (Yes) — VERIFY against codebook
+ppi_score,Single PPI_SCORE,"Progress out of Poverty Index 0-100, higher = less poor — CONTINUOUS OUTCOME"
+income_UGX,—,"NOT PRESENT in either CSV — explicitly NaN, never used"
+log_income,—,NOT PRESENT — do not report % income effects
+wealth_index,Derived %3.3.5,"PCA PC1 on H16_1..H16_14 assets, fitted on TRAIN ONLY"
+farm_per_person,Derived %3.3.5,farm_size / household_size
+mm_intensity,Derived %3.3.5,mobile_money_own + phone_own
