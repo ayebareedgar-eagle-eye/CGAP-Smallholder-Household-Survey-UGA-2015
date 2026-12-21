@@ -4,12 +4,54 @@ import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="CGAP 2015 -FINANCIAL INCLUSION(Mobile Money)", layout="wide")
 st.markdown("""
+
+# --- FIX FAINT TEXT 
 <style>
-.stApp p, .stApp label {
-    color: #111111 !important;
-    font-weight: 500 !important;
-.stApp{background-color:#FBF9F4}
-.result-box{background:white;border:1px solid #E5D
+    /* Main app background - pure white */
+    .stApp {
+        background-color: #FFFFFF;
+    }
+
+    /* ALL text - make it near-black and bolder */
+    .stApp p, .stApp label, .stApp span, .stApp div,
+    .stMarkdown, .stText, .stCaption {
+        color: #111111 !important;
+        font-size: 17px !important;
+        line-height: 1.6 !important;
+        font-weight: 500 !important;
+        opacity: 1 !important;
+    }
+
+    /* Headings - pure black */
+    .stApp h1, .stApp h2, .stApp h3 {
+        color: #000000 !important;
+        font-weight: 800 !important;
+    }
+
+    /* Input labels - these are the faintest ones */
+    label, .stSelectbox label, .stNumberInput label, .stTextInput label {
+        color: #000000 !important;
+        font-weight: 700 !important;
+        font-size: 16px !important;
+        opacity: 1 !important;
+    }
+
+    /* Input boxes - dark text inside */
+    input, select, textarea {
+        color: #000000 !important;
+        font-weight: 600 !important;
+        -webkit-text-fill-color: #000000 !important;
+        opacity: 1 !important;
+    }
+
+    /* Buttons */
+    .stButton > button {
+        color: #FFFFFF !important;
+        background-color: #000000 !important;
+        font-weight: 700 !important;
+        font-size: 17px !important;
+    }
+</style>
 """, unsafe_allow_html=True)
 
 st.title("CGAP 2015 - MOBILE MONEY EFFECT ON SMALLHOLDER HOUSEHOLD WELFARE (Dashboard)")
