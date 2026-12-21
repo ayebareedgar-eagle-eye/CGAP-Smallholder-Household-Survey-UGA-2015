@@ -104,15 +104,17 @@ col1, col2 = st.columns(2)
 with col1:
     st.markdown('<div class="result-box">', unsafe_allow_html=True)
     st.subheader("1. Financial Inclusion")
-    st.metric("Predicted P(Financially Included)", f"{prob:.1%}")
     risk = 1 - prob
     if risk <= 0.33:
-        st.write("Exploratory risk group: Low risk of exclusion")
+        risk_text = "Exploratory risk group: Low risk of exclusion"
     elif risk <= 0.66:
-        st.write("Exploratory risk group: Medium risk of exclusion")
+        risk_text = "Exploratory risk group: Medium risk of exclusion"
     else:
-        st.write("Exploratory risk group: High risk of exclusion")
-    st.markdown('</div>', unsafe_allow_html=True)
+        risk_text = "Exploratory risk group: High risk of exclusion"
+
+    st.markdown(f'<div style="color:white; font-size:14px;">Predicted P(Financially Included)</div>', unsafe_allow_html=True)
+    st.markdown(f'<div style="color:#90EE90; font-size:48px; font-weight:700; line-height:1.1;">{prob:.1%}</div>', unsafe_allow_html=True)
+    st.markdown(f'<div style="color:#FF4444; font-size:14px; margin-top:8px;">{risk_text}</div>', unsafe_allow_html=True)
 with col2:
     st.markdown('<div class="result-box">', unsafe_allow_html=True)
     st.subheader("2. Welfare (PPI Score)")
