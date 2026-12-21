@@ -5,9 +5,11 @@ import matplotlib.pyplot as plt
 st.set_page_config(page_title="CGAP 2015 -FINANCIAL INCLUSION(Mobile Money)", layout="wide")
 st.markdown("""
 <style>
+.stApp p, .stApp label {
+    color: #111111 !important;
+    font-weight: 500 !important;
 .stApp{background-color:#FBF9F4}
-.result-box{background:white;border:1px solid #E5DDC8;border-radius:12px;padding:16px}
-</style>
+.result-box{background:white;border:1px solid #E5D
 """, unsafe_allow_html=True)
 
 st.title("CGAP 2015 - MOBILE MONEY EFFECT ON SMALLHOLDER HOUSEHOLD WELFARE (Dashboard)")
