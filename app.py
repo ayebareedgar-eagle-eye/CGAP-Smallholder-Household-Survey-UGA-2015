@@ -118,13 +118,16 @@ with col1:
 with col2:
     st.markdown('<div class="result-box">', unsafe_allow_html=True)
     st.subheader("2. Welfare (PPI Score)")
-    st.metric("Predicted PPI Score (0-100)", f"{ppi_pred:.1f}")
     if ppi_pred >= 55:
-        st.write("Predicted profile: relatively less poor (high PPI)")
+        profile_text = "Predicted profile: relatively less poor (high PPI)"
     elif ppi_pred >= 40:
-        st.write("Predicted profile: middle PPI range")
+        profile_text = "Predicted profile: middle PPI range"
     else:
-        st.write("Predicted profile: relatively more poor (low PPI)")
+        profile_text = "Predicted profile: relatively more poor (low PPI)"
+
+    st.markdown(f'<div style="color:white; font-size:14px;">Predicted PPI Score (0-100)</div>', unsafe_allow_html=True)
+    st.markdown(f'<div style="color:#90EE90; font-size:48px; font-weight:700; line-height:1.1;">{ppi_pred:.1f}</div>', unsafe_allow_html=True)
+    st.markdown(f'<div style="color:#FF4444; font-size:14px; margin-top:8px;">{profile_text}</div>', unsafe_allow_html=True)
     st.markdown('</div>', unsafe_allow_html=True)
 
 st.divider()
