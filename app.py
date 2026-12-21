@@ -9,8 +9,6 @@ st.markdown("""
     .stMarkdown, .stCaption, small {
         opacity: 1 !important;
     }
-
-    /* Add BLUE MENU word next to the >> arrow */
     [data-testid="collapsedControl"]::after {
         content: "MENU";
         color: #4DB8FF !important;
