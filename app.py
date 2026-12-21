@@ -4,7 +4,18 @@ import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="CGAP 2015 -FINANCIAL INCLUSION(Mobile Money)", layout="wide")
 st.markdown('<div style="position:fixed; top:13px; left:52px; z-index:999999; color:#4DB8FF; font-size:17px; font-weight:900; letter-spacing:1px; background-color:transparent; pointer-events:none;">MENU</div>', unsafe_allow_html=True)
-
+st.markdown("""
+<style>
+    [data-testid="collapsedControl"],
+    [data-testid="collapsedControl"] button,
+    [data-testid="collapsedControl"] svg,
+    [data-testid="collapsedControl"] * {
+        color: #4DB8FF !important;
+        fill: #4DB8FF !important;
+        stroke: #4DB8FF !important;
+    }
+</style>
+""", unsafe_allow_html=True)
 st.title("CGAP 2015 - MOBILE MONEY EFFECT ON SMALLHOLDER HOUSEHOLD WELFARE (Dashboard)")
 st.markdown('<p style="color:#4DB8FF; font-size:17px; margin-top:-10px;">Predictions are ASSOCIATIONAL, NOT CAUSAL. PPI_SCORE range = 0-100, Higher = Less Poor.</p>', unsafe_allow_html=True)
 
