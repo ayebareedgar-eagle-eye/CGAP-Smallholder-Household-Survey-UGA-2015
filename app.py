@@ -9,7 +9,7 @@ st.title("CGAP 2015 - MOBILE MONEY EFFECT ON SMALLHOLDER HOUSEHOLD WELFARE (Dash
 st.markdown('<p style="right:60px; color:#FF4444; font-size:17px; font-weight:500; margin-top:-10px;">A Machine Learning Research Study by AYEBARE EDGAR.</p>', unsafe_allow_html=True)
 
 
-st.markdown('<p style="color:#007BFF; font-size:19px; font-weight:600; margin-top:-10px;">Predictions are ASSOCIATIONAL, NOT CAUSAL. PPI_SCORE range = 0-100, Higher = Less Poor.</p>', unsafe_allow_html=True)
+st.markdown('<p style="color:#007BFF; font-size:19px; font-weight:600; margin-top:-15px;">Predictions are ASSOCIATIONAL, NOT CAUSAL.(PPI_SCORE Range = 0-100, Higher = Less Poor.)</p>', unsafe_allow_html=True)
 @st.cache_resource
 def load_everything():
     df = pd.read_csv("analytical_dataset.csv")
