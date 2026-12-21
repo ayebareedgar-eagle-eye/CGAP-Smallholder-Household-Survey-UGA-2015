@@ -3,11 +3,13 @@ import pandas as pd, numpy as np, pickle
 import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="CGAP 2015 -FINANCIAL INCLUSION(Mobile Money)", layout="wide")
-st.markdown('<div style="position:fixed; top:15px; left:40px; z-index:999999; color:#4DB8FF; font-size:17px; font-weight:900; letter-spacing:1px; pointer-events:none;">MENU</div>', unsafe_allow_html=True)
+st.markdown('<div style="position:fixed; top:15px; left:40px; z-index:999999; color:#A6192E; font-size:17px; font-weight:900; letter-spacing:1px; pointer-events:none;">MENU</div>', unsafe_allow_html=True)
 
 st.title("CGAP 2015 - MOBILE MONEY EFFECT ON SMALLHOLDER HOUSEHOLD WELFARE (Dashboard)")
-st.markdown('<p style="color:#4DB8FF; font-size:17px; margin-top:-10px;">Predictions are ASSOCIATIONAL, NOT CAUSAL. PPI_SCORE range = 0-100, Higher = Less Poor.</p>', unsafe_allow_html=True)
+st.markdown('<p style="color:#FF4444; font-size:17px; font-weight:700; margin-top:-10px;">A Machine Learning Research Study by AYEBARE EDGAR.</p>', unsafe_allow_html=True)
 
+
+st.markdown('<p style="color:#007BFF; font-size:19px; font-weight:800; margin-top:-10px;">Predictions are ASSOCIATIONAL, NOT CAUSAL. PPI_SCORE range = 0-100, Higher = Less Poor.</p>', unsafe_allow_html=True)
 @st.cache_resource
 def load_everything():
     df = pd.read_csv("analytical_dataset.csv")
