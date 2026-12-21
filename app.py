@@ -13,7 +13,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.title("CGAP 2015 - MOBILE MONEY EFFECT ON SMALLHOLDER HOUSEHOLD WELFARE (Dashboard)")
-st.markdown('<p style="color:#ADD8E6; font-size:17px; margin-top:-10px;">Predictions are ASSOCIATIONAL, NOT CAUSAL. PPI_SCORE range = 0-100, Higher = Less Poor.</p>', unsafe_allow_html=True
+st.markdown('<p style="color:#ADD8E6; font-size:17px; margin-top:-10px;">Predictions are ASSOCIATIONAL, NOT CAUSAL. PPI_SCORE range = 0-100, Higher = Less Poor.</p>', unsafe_allow_html=True)
 
 @st.cache_resource
 def load_everything():
