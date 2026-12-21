@@ -260,7 +260,7 @@ It builds a row from training medians/modes and overwrites only the slider value
 
 With the warning: **changing Mobile Money from No to Yes changes the prediction, not a causal effect.**
 
-Launch Project Dashboard on 
+Copy Link and Launch Project Dashboard on 
 Streamlit at :
 
 ```bash
