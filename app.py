@@ -5,25 +5,29 @@ import matplotlib.pyplot as plt
 st.set_page_config(page_title="CGAP 2015 -FINANCIAL INCLUSION(Mobile Money)", layout="wide")
 st.markdown("""
 <style>
-.stApp{background-color:#FBF9F4}
-.result-box{background:white;border:1px solid #E5DDC8;border-radius:12px;padding:16px}
-[data-testid="collapsedControl"] {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-}
-[data-testid="collapsedControl"]::after {
-    content: "MENU";
-    color: #3B82F6;
-    font-weight: 800;
-    font-size: 16px;
-    letter-spacing: 1px;
-}
+    .stApp p, .stApp label, .stApp span, .stApp h1, .stApp h2, .stApp h3,
+    .stMarkdown, .stCaption, small {
+        opacity: 1 !important;
+    }
+
+    /* Add BLUE MENU word next to the >> arrow */
+    [data-testid="collapsedControl"]::after {
+        content: "MENU";
+        color: #4DB8FF !important;
+        font-size: 17px !important;
+        font-weight: 900 !important;
+        margin-left: 6px !important;
+        letter-spacing: 1px;
+    }
+
+    [data-testid="collapsedControl"] {
+        color: #4DB8FF !important;
+    }
 </style>
 """, unsafe_allow_html=True)
 
 st.title("CGAP 2015 - MOBILE MONEY EFFECT ON SMALLHOLDER HOUSEHOLD WELFARE (Dashboard)")
-st.markdown('<p style="color:#ADD8E6; font-size:17px; margin-top:-10px;">Predictions are ASSOCIATIONAL, NOT CAUSAL. PPI_SCORE range = 0-100, Higher = Less Poor.</p>', unsafe_allow_html=True)
+st.markdown('<p style="color:#4DB8FF; font-size:17px; margin-top:-10px;">Predictions are ASSOCIATIONAL, NOT CAUSAL. PPI_SCORE range = 0-100, Higher = Less Poor.</p>', unsafe_allow_html=True)
 
 @st.cache_resource
 def load_everything():
