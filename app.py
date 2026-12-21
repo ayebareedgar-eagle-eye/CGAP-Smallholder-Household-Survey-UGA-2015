@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd, numpy as np, pickle
 
 # ================= THEME =================
-st.set_page_config(page_title="CGAP 2015 | Mobile Money & Welfare", layout="wide", page_icon="🌱")
+st.set_page_config(page_title="CGAP 2015 | FINANCIAL INCLUSION(Mobile Money) IMPACT ON SMALLHOLDER WELFARE", layout="wide", page_icon="🌱")
 st.markdown("""
 <style>
 .stApp{background:linear-gradient(180deg,#FFF8EC 0%,#FFFDF7 55%,#F2F7F0 100%)}
