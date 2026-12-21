@@ -260,8 +260,9 @@ It builds a row from training medians/modes and overwrites only the slider value
 
 With the warning: **changing Mobile Money from No to Yes changes the prediction, not a causal effect.**
 
-Launch (from the notebook / locally):
+Launch Project Dashboard on 
+Streamlit at :
 
 ```bash
 streamlit run app.py
-# In Colab, the notebook exposes port 8501 with LocalTunnel
+https://cgap-smallholder-household-survey-uga-2015-ep4ury7cnne7zxzs7kn.streamlit.app/
