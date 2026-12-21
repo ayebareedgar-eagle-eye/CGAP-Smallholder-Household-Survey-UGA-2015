@@ -5,10 +5,20 @@ import matplotlib.pyplot as plt
 st.set_page_config(page_title="CGAP 2015 -FINANCIAL INCLUSION(Mobile Money)", layout="wide")
 st.markdown("""
 <style>
-    .stApp p, .stApp label, .stApp span, .stApp h1, .stApp h2, .stApp h3,
-    .stMarkdown, .stCaption, small {
-        opacity: 1 !important;
-    }
+.stApp{background-color:#FBF9F4}
+.result-box{background:white;border:1px solid #E5DDC8;border-radius:12px;padding:16px}
+[data-testid="collapsedControl"] {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+[data-testid="collapsedControl"]::after {
+    content: "MENU";
+    color: #3B82F6;
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
 </style>
 """, unsafe_allow_html=True)
 
